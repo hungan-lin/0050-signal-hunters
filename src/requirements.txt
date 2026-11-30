@@ -1,0 +1,11 @@
+# Python 3.10.12（實驗執行環境）
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+statsmodels==0.14.6
+scikit-learn==1.7.2
+matplotlib==3.10.9
+tensorflow==2.21.0
+yfinance==0.2.66        # 僅 download_data.py 使用
+python-docx==1.2.0      # 僅文件產出使用
+openpyxl==3.1.5

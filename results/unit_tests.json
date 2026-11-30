@@ -1,0 +1,62 @@
+[
+  {
+    "test": "特徵數 = 19 且無重複",
+    "pass": true
+  },
+  {
+    "test": "標籤 y_t = 1(P_{t+1} > P_t) 逐點抽驗",
+    "pass": true
+  },
+  {
+    "test": "特徵無前視（截斷重算一致）",
+    "pass": true
+  },
+  {
+    "test": "predictions.csv 長度 = 測試集長度",
+    "pass": true
+  },
+  {
+    "test": "predictions.csv 日期 = 測試集日期",
+    "pass": true
+  },
+  {
+    "test": "全部模型與基準線共用同一日期索引（無缺值）",
+    "pass": true
+  },
+  {
+    "test": "y_true 與資料集標籤一致",
+    "pass": true
+  },
+  {
+    "test": "ARIMA 首筆預測可重現且僅用訓練資料",
+    "pass": true
+  },
+  {
+    "test": "ARIMAX 外生變數已落後一期（無前視）",
+    "pass": true
+  },
+  {
+    "test": "LSTM 序列含 t 日（X[t-L+1..t] → y_t）",
+    "pass": true
+  },
+  {
+    "test": "乘法成本 + 期末強制平倉（B&H）",
+    "pass": true
+  },
+  {
+    "test": "B&H 買賣各一次",
+    "pass": true
+  },
+  {
+    "test": "全空手策略權益恆為 1",
+    "pass": true
+  },
+  {
+    "test": "交易次數分類正確（買/賣/單邊/來回）",
+    "pass": true
+  },
+  {
+    "test": "執行延遲 lag=1 邏輯正確",
+    "pass": true
+  }
+]

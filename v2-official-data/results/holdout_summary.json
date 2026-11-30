@@ -1,0 +1,75 @@
+{
+ "protocolA_eval_agreement": {
+  "Momentum": 1.0,
+  "ARIMA": 1.0,
+  "ARIMAX·aux": 1.0,
+  "ARIMAX·ind": 1.0,
+  "ARIMAX·all": 1.0,
+  "Logit·aux": 1.0,
+  "Logit·ind": 1.0,
+  "Logit·all": 0.9972714870395635,
+  "LSTM·price": 1.0,
+  "LSTM·aux": 1.0,
+  "LSTM·ind": 1.0,
+  "LSTM·all": 1.0
+ },
+ "protocolA_eval_max_proba_diff": {
+  "Logit·all": 0.000562318490512248,
+  "LSTM·price": 1.0874481204403708e-07,
+  "LSTM·all": 8.88938903598202e-08
+ },
+ "holdout_A": {
+  "n": 414,
+  "start": "2025-01-02",
+  "end": "2026-09-23",
+  "up_ratio": 0.5314009661835749,
+  "spa_p_consistent": 0.837,
+  "spa_p_lower": 0.6629,
+  "dm": {
+   "ARIMA vs ARIMAX·ind": {
+    "DM": 1.6135896739398787,
+    "p": 0.10738022250327443
+   },
+   "ARIMA vs ARIMAX·all": {
+    "DM": 1.4180572677493934,
+    "p": 0.15692811725644223
+   },
+   "LSTM·price vs LSTM·ind": {
+    "DM": -1.3802975840129887,
+    "p": 0.16824167451716707
+   },
+   "LSTM·price vs LSTM·all": {
+    "DM": -0.3760599387225405,
+    "p": 0.7070654334509159
+   }
+  },
+  "mde80": 0.06884519545570292
+ },
+ "holdout_B": {
+  "n": 414,
+  "start": "2025-01-02",
+  "end": "2026-09-23",
+  "up_ratio": 0.5314009661835749,
+  "spa_p_consistent": 0.8472,
+  "spa_p_lower": 0.7297,
+  "dm": {
+   "ARIMA vs ARIMAX·ind": {
+    "DM": 0.7705503513909587,
+    "p": 0.4414140591330658
+   },
+   "ARIMA vs ARIMAX·all": {
+    "DM": 1.3456620535903656,
+    "p": 0.17914980256293145
+   },
+   "LSTM·price vs LSTM·ind": {
+    "DM": -0.3818011428776067,
+    "p": 0.7028052355713161
+   },
+   "LSTM·price vs LSTM·all": {
+    "DM": -0.1018117499052713,
+    "p": 0.9189555099484958
+   }
+  },
+  "mde80": 0.06884519545570292
+ }
+}

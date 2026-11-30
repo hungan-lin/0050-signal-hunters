@@ -1,0 +1,42 @@
+{
+ "spa_direction": {
+  "models": [
+   "Momentum",
+   "ARIMA",
+   "ARIMAX·aux",
+   "ARIMAX·ind",
+   "ARIMAX·all",
+   "Logit·aux",
+   "Logit·ind",
+   "Logit·all",
+   "LSTM·price",
+   "LSTM·aux",
+   "LSTM·ind",
+   "LSTM·all"
+  ],
+  "n_models": 12,
+  "p_lower": 0.434,
+  "p_consistent": 0.5948,
+  "p_upper": 0.5948,
+  "best_model": "ARIMAX·all",
+  "best_DA": 0.5402455661664394
+ },
+ "spa_backtest_main_net": {
+  "strategies": [
+   "ARIMA",
+   "ARIMAX·ind",
+   "ARIMAX·all",
+   "Logit·all",
+   "LSTM·price",
+   "LSTM·all",
+   "Momentum"
+  ],
+  "p_consistent": 0.551,
+  "p_upper": 0.9999
+ },
+ "spa_backtest_delayed_net": {
+  "p_consistent": 0.569,
+  "p_upper": 1.0
+ },
+ "n_refits": 37
+}

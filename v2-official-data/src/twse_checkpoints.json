@@ -1,0 +1,14 @@
+{"source": "TWSE STOCK_DAY official API", "fetched": "2026-07-11",
+ "note": "close prices in TWD, volume in shares; used to validate repaired dataset",
+ "checkpoints": [
+  {"date": "2010-01-04", "close": 56.50, "volume": 20083125},
+  {"date": "2010-01-22", "close": 54.40, "volume": 29477562},
+  {"date": "2010-01-25", "close": 54.20, "volume": 12845252},
+  {"date": "2010-01-29", "close": 53.00, "volume": 13799786},
+  {"date": "2014-01-02", "close": 58.55, "volume": 10762073},
+  {"date": "2014-01-15", "close": 58.40, "volume": 11675845},
+  {"date": "2014-01-27", "close": 57.60, "volume": 21325343},
+  {"date": "2024-12-02", "close": 191.70, "volume": 11039116},
+  {"date": "2024-12-16", "close": 196.10, "volume": 7781281},
+  {"date": "2024-12-31", "close": 195.75, "volume": 8290222}
+]}
